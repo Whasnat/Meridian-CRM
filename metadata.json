@@ -1,0 +1,6 @@
+{
+  "name": "Meridian CRM",
+  "description": "Relational sales CRM and deal pipeline app with companies, contacts, deal stages, expected close dates, and quarterly revenue forecast charts backed by PostgreSQL on Cloud SQL.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
